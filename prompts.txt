@@ -1,0 +1,371 @@
+
+
+
+Token: 
+
+
+
+A. Simple English
+
+Hello, how are you?
+
+B. Technical sentence
+
+Artificial intelligence is transforming software engineering.
+
+C. Code
+
+function calculateTotal(price, quantity) {\n  return price * quantity;\n}
+
+D. Nepali
+
+नमस्ते, तपाईंलाई कस्तो छ?
+
+E. Emoji
+
+I love programming 🚀🔥
+
+F. Long number / unusual string
+
+12345678901234567890
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Demo-1 : 
+You are an experienced computer science instructor teaching first-year IT students.
+
+Explain the difference between a compiler, an interpreter, and a just-in-time (JIT) compiler.
+
+Audience:
+- Beginner IT students who know basic programming but may not understand how code is executed.
+
+Requirements:
+1. Start with a simple real-world analogy.
+2. Explain what happens when source code is executed in each approach.
+3. Give one practical example of a language or runtime associated with each approach. Be precise: mention that real language implementations can use more than one execution strategy.
+4. Include a comparison table with these columns: Approach, When translation happens, What is produced, Main advantage, Main trade-off.
+5. Explain one common misconception.
+6. End with three short quiz questions. Do not reveal the answers until after the questions.
+
+Use clear language. Avoid unnecessary jargon. If a detail depends on the implementation, say so rather than oversimplifying.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+demo-2 : 
+Create a polished 16:9 educational poster for an IT student workshop titled:
+
+"FROM AI USER TO AI BUILDER"
+
+Main visual:
+A university IT student sitting at a desk with a laptop. On the laptop screen, show a clean visual progression from a simple text prompt to code, then to a working web application. Around the student, subtly include visual symbols for data, neural networks, software engineering and creativity.
+
+Composition:
+- Wide landscape 16:9 layout.
+- Main student and laptop positioned slightly to the right.
+- Large, highly readable title on the left.
+- Clear visual hierarchy with generous negative space.
+- Modern, premium technology-event art direction.
+- Deep navy background with restrained cyan and teal accents.
+- Professional editorial illustration, crisp details, balanced lighting.
+- Suitable for a college projector and social media promotion.
+
+Exact text to include:
+FROM AI USER TO AI BUILDER
+Understand. Experiment. Build.
+
+Do not add any other words, logos, dates, or made-up text. Keep the typography clean and spell the supplied text exactly.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+demo-3: website
+Act as a senior product designer and frontend engineer. Build a complete, responsive student study-planner website called "StudyFlow".
+
+GOAL
+Help college students organize assignments, exams and study sessions in one simple dashboard.
+
+TECHNICAL REQUIREMENTS
+- Use React with TypeScript.
+- Use Vite for the project setup.
+- Use plain CSS or CSS modules. Do not use a component library.
+- Use localStorage for persistence. No backend or authentication is required.
+- Use lucide-react for icons if available; otherwise use simple inline SVG icons.
+- Create clean, reusable components and keep the code readable.
+
+CORE FEATURES
+1. Dashboard summary cards: Tasks Today, Upcoming Deadlines, Completed This Week.
+2. Add a task with title, subject, due date, priority and status.
+3. Filter tasks by All, Pending and Completed.
+4. Search tasks by title or subject.
+5. Mark a task as complete and allow it to be reopened.
+6. Delete a task with a confirmation step.
+7. Show an empty state when there are no tasks.
+8. Include a small "Today's focus" section with three suggested study actions.
+
+DESIGN DIRECTION
+- Modern, premium student productivity product.
+- Light warm-gray background, white surfaces, deep navy text and restrained teal accents.
+- Clear typography, strong spacing and consistent visual hierarchy.
+- Responsive layout for desktop, tablet and mobile.
+- Avoid excessive gradients, glassmorphism, giant rounded cards and decorative clutter.
+- Make the interface feel like a real product, not a generic AI-generated landing page.
+
+INTERACTION AND QUALITY
+- All buttons and controls must work.
+- Validate required fields and dates.
+- Persist tasks after refresh using localStorage.
+- Use realistic sample tasks on first load, but allow the user to clear them.
+- Handle edge cases such as blank titles and invalid dates.
+- Ensure keyboard accessibility and visible focus states.
+
+WORKFLOW
+1. First inspect the existing project files and tell me your implementation plan.
+2. Then implement the application.
+3. Run the project and inspect the browser preview.
+4. Test adding, completing, filtering, searching, deleting and refreshing tasks.
+5. Fix any issues you find.
+6. At the end, summarize the files changed, features implemented and tests performed.
+
+Do not merely provide code snippets or a tutorial. Create the actual working project in the available workspace. If a requirement cannot be completed in this environment, explain the limitation clearly.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+follow up prompt: 
+Review the StudyFlow application you just built as a senior frontend engineer and QA tester.
+
+Do not redesign the whole application.
+
+Test these exact cases:
+1. Add a task with all fields completed.
+2. Try to add a task with an empty title.
+3. Mark a task complete, then reopen it.
+4. Filter by Pending and Completed.
+5. Search for a subject that exists and one that does not.
+6. Delete a task and check the confirmation behavior.
+7. Refresh the browser and confirm that tasks persist.
+8. Resize the browser to a mobile width and inspect the layout.
+
+Identify actual bugs or usability problems. Fix them, rerun the relevant tests, and report which cases passed or failed. Do not claim a test passed unless you actually ran it.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+demo: debug code like engineer
+Act as a senior JavaScript engineer helping a beginner understand a bug.
+
+Here is the code:
+
+function calculateAverage(numbers) {
+  let total = 0;
+
+  for (let i = 0; i <= numbers.length; i++) {
+    total += numbers[i];
+  }
+
+  return total / numbers.length;
+}
+
+console.log(calculateAverage([10, 20, 30]));
+console.log(calculateAverage([]));
+console.log(calculateAverage([5]));
+
+Tasks:
+1. Do not immediately rewrite the whole function.
+2. Explain what the function is intended to do.
+3. Trace the first test case step by step, showing the value of i, numbers[i] and total.
+4. Identify every bug or edge case.
+5. Explain why the loop condition is incorrect.
+6. Explain what happens when the array is empty.
+7. Provide a corrected version.
+8. Add a version that validates whether the input is an array of finite numbers.
+9. Give me five test cases with expected outputs.
+10. Explain the lesson in beginner-friendly language.
+
+Separate the original bugs from optional improvements. Do not claim that code has been executed unless you actually run it.
+
+
+
+
+
+
+
+follow-up: test the AI answer
+Now act as a skeptical code reviewer. Look for mistakes in your previous answer.
+
+Check:
+- Empty array behavior.
+- Non-array input.
+- Strings inside the array.
+- NaN and Infinity.
+- A one-element array.
+- Whether the returned result is mathematically correct.
+
+If you find a problem, explain it and revise the implementation. Do not defend an incorrect earlier answer.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
